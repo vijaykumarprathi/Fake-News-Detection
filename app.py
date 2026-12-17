@@ -16,7 +16,7 @@ import streamlit as st
 
 # Project directory and artifact paths
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "model" / "fake_news_model.pkl"
+MODEL_PATH = BASE_DIR / "fake_news_model.pkl"
 DATABASE_DIR = BASE_DIR / "database"
 DB_PATH = DATABASE_DIR / "predictions.db"
 
